@@ -2,4 +2,4 @@
 
 [Español](./ES:Home)
 
-[русский](./RU:Home)
+[русский](./ru/Home)
