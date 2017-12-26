@@ -1,1 +1,1 @@
-Welcome
+[English](EN:Home)
