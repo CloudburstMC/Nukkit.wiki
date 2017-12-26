@@ -1,1 +1,0 @@
-Welcome to the Nukkit Wiki! There is not much here at the moment however you can change that by creating new pages to increase the information here.
