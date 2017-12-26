@@ -1,3 +1,3 @@
 [English][en-home]
 
-[en-home]: EN:Home
+[en-home]: ./EN:Home
