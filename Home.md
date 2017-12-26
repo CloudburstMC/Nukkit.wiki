@@ -1,5 +1,5 @@
-[English](./EN:Home)
+[English](EN)
 
-[Español](./ES:Home)
+[Español](ES)
 
-[русский](./ru/Home)
+[русский](RU)
