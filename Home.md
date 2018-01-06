@@ -1,5 +1,1 @@
-[English](./EN:Home)
-
-[Español](./ES:Home)
-
-[русский](./RU:Home)
+# [Wiki](https://potestas.xyz/wiki/index)
